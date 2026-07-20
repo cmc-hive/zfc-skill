@@ -68,4 +68,4 @@ cd ~/.claude/skills/zfc && bash -c "$(awk '/^```bash$/{f=1;next}/^```$/{f=0}f' S
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The essay remains © Steve Yegge; this repo distills and quotes it with attribution.
+MIT with AI-Lab Rider — free for humans and companies; all rights void for OpenAI/Anthropic and affiliates, including any dataset, training, or evaluation use. See [LICENSE](LICENSE). The essay remains © Steve Yegge; this repo distills and quotes it with attribution.

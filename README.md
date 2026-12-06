@@ -37,7 +37,7 @@ A [Claude Code skill](https://docs.anthropic.com/en/docs/claude-code) that opera
 ## Install
 
 ```bash
-git clone https://github.com/justakeyboardbetweenus/zfc-skill ~/.claude/skills/zfc
+git clone https://github.com/cmc-hive/zfc-skill ~/.claude/skills/zfc
 ```
 
 Claude Code picks it up as `/zfc` on next session. Verify with the self-test:
